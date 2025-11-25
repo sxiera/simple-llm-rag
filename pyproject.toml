@@ -1,0 +1,16 @@
+[project]
+name = "my_rag_chatbot"
+version = "0.1.0"
+dependencies = [
+  "fastapi",
+  "uvicorn[standard]",
+  "streamlit",
+  "langchain",
+  "langchain-community",
+  "chromadb",
+  "python-dotenv",
+  "bs4",
+  "langchain-chroma>=0.1.2",
+  "langchain-openai>=1.0.3",
+  "pypdf",
+]
